@@ -1,11 +1,13 @@
 paper:
-  study_handle: rep-pnas
+  doi: https://doi.org/10.1073/pnas.2618942123
+  article_url: https://www.pnas.org/doi/10.1073/pnas.2618942123
   materials: folder
-  study_folder: rep-pnas-2026
-  study_repo: replicate-anything/rep-pnas-2026
+  study_folder: rep-10.1073-pnas.2618942123
+  study_repo: replicate-anything/rep-10.1073-pnas.2618942123
   study_ref: main
   title: "Digital literacy alters engagement with emotionally manipulative political content on social media"
-  year: 2025
+  journal: Proceedings of the National Academy of Sciences
+  year: 2026
   authors: "Kristina A. Pedersen, Ferdinand Geissler, Felix Hartmann, Johannes Giesecke, Macartan Humphreys, Heike Klüver"
   dependencies:
     - tidyverse
@@ -29,7 +31,7 @@ languages:
 collections:
   - IPI
 
-repo: replicate-anything/rep-pnas-2026
+repo: replicate-anything/rep-10.1073-pnas.2618942123
 
 # sidebar: ordered exhibit families + reserved Steps (prep/transform block).
 sidebar:
