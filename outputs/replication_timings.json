@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-21T07:52:27Z",
+  "generated_at": "2026-12-10T14:11:19Z",
   "steps": {
     "tab_s4_experiment": {
       "seconds": 0.59,
@@ -152,9 +152,9 @@
       "recorded_at": "2026-10-21T07:35:27Z"
     },
     "fig_1": {
-      "seconds": 6.3,
+      "seconds": 8.89,
       "status": "ok",
-      "recorded_at": "2026-10-21T07:52:27Z"
+      "recorded_at": "2026-12-10T14:11:19Z"
     },
     "tab_s12": {
       "seconds": 0.35,
