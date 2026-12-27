@@ -14,7 +14,7 @@ paper:
   pages: e2618942123
   year: 2026
   # Use middle initial so Shiny et al. label is "Pedersen" (not "Aleksandrovna Pedersen")
-  authors: "Kristina A. Pedersen, Ferdinand Geissler, Felix Hartmann, Johannes Giesecke, Macartan Humphreys, Heike Klüver"
+  author: "Pedersen, Kristina Aleksandrovna and Geissler, Ferdinand and Hartmann, Felix and Giesecke, Johannes and Humphreys, Macartan and Klüver, Heike"
   abstract: >
     Emotionally charged political content thrives in short-form video environments
     optimized for attention and rapid interaction. Can digital literacy interventions
@@ -39,6 +39,12 @@ paper:
     - ggrepel
     - ggh4x
     - ggalluvial
+    - testthat
+
+helpers:
+  - code/helpers_labels.R
+  - code/helpers_estimation.R
+  - code/helpers_graphing.R
 
 maintainer:
   name: Macartan Humphreys

@@ -8,19 +8,6 @@ if (!isTRUE(here_ok)) {
 }
 options(replicateEverything.quiet_run = TRUE)
 
-study_root <- function() {
-  normalizePath(testthat::test_path("..", ".."), winslash = "/", mustWork = TRUE)
-}
-
-golden_csv <- function(id) {
-  utils::read.csv(
-    file.path(study_root(), "tests", "goldens", paste0(id, ".csv")),
-    stringsAsFactors = FALSE,
-    check.names = FALSE,
-    fileEncoding = "UTF-8"
-  )
-}
-
 run_step <- function(id, given = "parents", format = FALSE) {
   root <- study_root()
   old <- getwd()
@@ -29,8 +16,14 @@ run_step <- function(id, given = "parents", format = FALSE) {
   replicateEverything::run_replication("here", id, given = given, format = format)
 }
 
-source(file.path(
-  normalizePath(testthat::test_path(".."), winslash = "/", mustWork = TRUE),
-  "substantive",
-  "compare.R"
-))
+local({
+  substantive_dir <- normalizePath(
+    file.path(testthat::test_path(".."), "substantive"),
+    winslash = "/",
+    mustWork = TRUE
+  )
+  old <- getwd()
+  setwd(substantive_dir)
+  on.exit(setwd(old), add = TRUE)
+  source("helpers.R")
+})
