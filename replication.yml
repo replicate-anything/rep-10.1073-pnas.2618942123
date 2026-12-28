@@ -54,7 +54,7 @@ languages:
   - r
 
 collections:
-  - IPI
+  - M
 
 repo: replicate-anything/rep-10.1073-pnas.2618942123
 
