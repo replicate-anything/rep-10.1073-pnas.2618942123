@@ -2,7 +2,7 @@
 # Figure S13. Party-ID transitions, control group.
 # Execute with run_replication("here", "fig_s13").
 
-source("./helpers_graphing.R")
+source("code/helpers_graphing.R")
 
 make_fig_s13 <- function(data) {
   data$control

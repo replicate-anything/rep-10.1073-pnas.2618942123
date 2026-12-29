@@ -6,7 +6,7 @@ library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(estimatr, quietly = TRUE, warn.conflicts = FALSE)
 library(broom, quietly = TRUE, warn.conflicts = FALSE)
 library(knitr, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 make_tab_s9 <- function(data) {
   df <- data |>

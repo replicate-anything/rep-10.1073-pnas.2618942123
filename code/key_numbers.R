@@ -4,7 +4,7 @@
 # Execute with run_replication("here", "key_numbers").
 
 library(knitr, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 # Save key numbers used in the paper for display in key numbers table.
 key_numbers_fig_1 <- function(fig1, wave_9) {

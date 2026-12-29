@@ -3,8 +3,8 @@
 # Execute with run_replication("here", "fig_2").
 
 library(fixest, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_graphing.R")
 
 party_labels_az <- c("AfD", "BSW", "CDU/CSU", "FDP", "Grüne", "Linke", "SPD")
 

@@ -4,7 +4,7 @@
 
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(scales, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 make_fig_s2 <- function(data) {
   levels_vec <- c(

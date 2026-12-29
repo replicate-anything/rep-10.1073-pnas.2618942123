@@ -4,8 +4,8 @@
 
 library(haven, quietly = TRUE, warn.conflicts = FALSE)
 library(fixest, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_graphing.R")
 
 make_fig_s5 <- function(data) {
   fixest::setFixest_notes(FALSE)

@@ -3,8 +3,8 @@
 # Execute with run_replication("here", "tab_s12").
 
 library(estimatr, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
 
 make_tab_s12 <- function(data) {
   df <- data |>

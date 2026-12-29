@@ -2,9 +2,9 @@
 # Figure S9. Wave 2 effects after dropping repeated video exposure.
 # Execute with run_replication("here", "fig_s9").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
+source("code/helpers_graphing.R")
 
 make_fig_s9 <- function(data) {
   silence_fixest()

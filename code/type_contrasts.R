@@ -2,8 +2,8 @@
 # Wave 1 emotional-vs-other contrasts for Tables S5–S8.
 # Execute with run_replication("here", "type_contrasts").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
 
 make_type_contrasts <- function(data) {
   silence_fixest()

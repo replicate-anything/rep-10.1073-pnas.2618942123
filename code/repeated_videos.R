@@ -3,7 +3,7 @@
 # Execute with run_replication("here", "repeated_videos").
 
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 make_repeated_videos <- function(data) {
   repeats <- data |>

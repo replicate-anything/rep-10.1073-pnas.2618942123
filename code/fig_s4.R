@@ -2,9 +2,9 @@
 # Figure S4. Wave 1 effects by emotional strategy.
 # Execute with run_replication("here", "fig_s4").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
+source("code/helpers_graphing.R")
 
 make_fig_s4 <- function(data) {
   silence_fixest()

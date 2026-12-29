@@ -1,7 +1,7 @@
 # replicateEverything provenance: connector
 # Plot pieces shared by more than one figure.
 
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(ggh4x, quietly = TRUE, warn.conflicts = FALSE)

@@ -2,8 +2,8 @@
 # Table S13. PAP H1a on emotional political videos, Wave 1.
 # Execute with run_replication("here", "tab_s13").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
 
 make_tab_s13 <- function(data) {
   silence_fixest()

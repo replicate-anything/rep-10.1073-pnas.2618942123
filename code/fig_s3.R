@@ -4,8 +4,8 @@
 
 library(estimatr, quietly = TRUE, warn.conflicts = FALSE)
 library(broom, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_graphing.R")
 
 make_fig_s3 <- function(data) {
   outcome_order_levels <- engagement_outcomes()

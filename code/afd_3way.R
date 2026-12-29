@@ -2,8 +2,8 @@
 # Demeaned AfD triple interactions for Tables S10–S11.
 # Execute with run_replication("here", "afd_3way").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
 
 make_afd_3way <- function(data) {
   silence_fixest()

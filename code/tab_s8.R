@@ -2,8 +2,8 @@
 # Table S8. Emotional vs entertainment, Report. Reads type_contrasts.
 # Execute with run_replication("here", "tab_s8").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
 
 make_tab_s8 <- function(data) {
   data$emo_ent_report

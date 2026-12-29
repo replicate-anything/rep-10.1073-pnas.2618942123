@@ -2,7 +2,7 @@
 # Estimation helpers shared by more than one step.
 # Figure 1 writes this workshop model again in fig_1.R so that script stands alone.
 
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(fixest, quietly = TRUE, warn.conflicts = FALSE)

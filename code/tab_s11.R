@@ -2,8 +2,8 @@
 # Table S11. Long-term AfD triple interaction. Reads afd_3way.
 # Execute with run_replication("here", "tab_s11").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
 
 make_tab_s11 <- function(data) {
   data$long

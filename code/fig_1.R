@@ -5,8 +5,8 @@
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(fixest, quietly = TRUE, warn.conflicts = FALSE)
 library(broom, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_graphing.R")
 
 # Outcome ~ workshop_Treatment | video, clustered by respondent.
 # Looped over engagement outcomes and content strategies.

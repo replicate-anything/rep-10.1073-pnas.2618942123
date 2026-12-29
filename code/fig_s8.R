@@ -2,9 +2,9 @@
 # Figure S8. Figure 1 Wave 1 estimates among Wave 2 non-attriters.
 # Execute with run_replication("here", "fig_s8").
 
-source("./helpers_labels.R")
-source("./helpers_estimation.R")
-source("./helpers_graphing.R")
+source("code/helpers_labels.R")
+source("code/helpers_estimation.R")
+source("code/helpers_graphing.R")
 
 make_fig_s8 <- function(data) {
   silence_fixest()

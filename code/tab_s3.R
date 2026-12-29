@@ -3,7 +3,7 @@
 # Execute with run_replication("here", "tab_s3").
 
 library(knitr, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 make_tab_s3 <- function(data = NULL) {
   data.frame(

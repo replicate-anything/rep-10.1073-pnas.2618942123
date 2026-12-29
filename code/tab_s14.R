@@ -5,7 +5,7 @@
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(haven, quietly = TRUE, warn.conflicts = FALSE)
 library(fixest, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 make_tab_s14 <- function(data) {
   fixest::setFixest_notes(FALSE)

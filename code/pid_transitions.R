@@ -4,7 +4,7 @@
 
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(ggalluvial, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 build_pid_lodes <- function(df_input) {
   labs <- party_names

@@ -4,7 +4,7 @@
 
 library(tidyverse, quietly = TRUE, warn.conflicts = FALSE)
 library(knitr, quietly = TRUE, warn.conflicts = FALSE)
-source("./helpers_labels.R")
+source("code/helpers_labels.R")
 
 make_tab_s4_experiment <- function(data) {
   party_levels_s4 <- c("AfD", "BSW", "CDU/CSU", "FDP", "Grüne", "Linke", "SPD")

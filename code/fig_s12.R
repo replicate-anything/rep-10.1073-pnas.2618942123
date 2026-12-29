@@ -2,7 +2,7 @@
 # Figure S12. Party-ID transitions, treatment group.
 # Execute with run_replication("here", "fig_s12").
 
-source("./helpers_graphing.R")
+source("code/helpers_graphing.R")
 
 make_fig_s12 <- function(data) {
   data$treat
